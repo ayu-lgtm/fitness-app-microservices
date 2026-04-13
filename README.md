@@ -19,7 +19,8 @@ This project demonstrates a **real-world distributed system** where:
 
 # 🏗️ Architecture Diagram
 
-![Architecture](./assets/architecture.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e8cccceb-e210-4be0-a423-1509d1b5190d" />
+
 
 ---
 
